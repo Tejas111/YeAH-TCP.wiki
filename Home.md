@@ -12,4 +12,13 @@ Welcome to the YeAH-TCP wiki!
 * Get a clear picture of the different phases (slow start, congestion avoidance and fast recovery )
 
 **Tasks to be done:**
-* Understand basics of reno TCP and tahoe TCP algorithms, to understand the YeAH TCP algorithm better.
+* Understand basics of TCP TAHOE and TCP RENO algorithms, to understand the YeAH TCP algorithm better.
+
+# Week3 (October15-October21)
+**Tasks Completed:**
+* Differentiate between TCP TAHOE and TCP RENO with respect to the loss indication using 3 duplicate ACKs and timeout, and fast recovery and fast retransmission.
+* Go through the YeAH TCP algorithm in detail
+
+**Tasks to be done:**
+* Dry run the ns-3 and linux YeAH codes to understand the implementation details of YeAH TCP.
+* Download and install ns-3 and DCE.
