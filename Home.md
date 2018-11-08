@@ -22,3 +22,8 @@ Welcome to the YeAH-TCP wiki!
 **Tasks to be done:**
 * Dry run the ns-3 and linux YeAH codes to understand the implementation details of YeAH TCP.
 * Download and install ns-3 and DCE.
+
+# Week4 (October21-)
+** Tasks ongoing:**
+* Dumbbell topology with 5 leaf nodes are run for ns-3 and linux stacks, congestion window and queue size graphs are plotted and compared with each other.
+* Various parameters are being changed to try to overlap the ns-3 graph with the linux graph.
