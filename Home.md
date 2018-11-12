@@ -27,7 +27,7 @@ Welcome to the YeAH-TCP wiki!
 **Tasks Completed:**
 * Dumbbell topology with 5 leaf nodes are run for ns-3 and linux stacks, congestion window and queue size graphs are plotted and compared with each other.
 * Various parameters are being changed to try to overlap the ns-3 graph with the linux graph.
-* Bandwidths were changed according to the values provided in paper but the didn't match in the AIMD phase.
+* Bandwidths were changed according to the values provided in paper but the graphs didn't match in the AIMD phase.
 
 # Week5 and Week6 (October28 - November10)
 **Tasks Completed:**
